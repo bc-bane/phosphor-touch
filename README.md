@@ -1,6 +1,6 @@
 # Phosphor Touch Releases
 
-Official host desktop companion app for **Phosphor** — turning your iPad or Android tablet into an ultra-low latency monitor and interactive touch display.
+Official host desktop companion app for **Phosphor** — turning your iPad into a wired or wireless second display with touch, trackpad and keyboard control.
 
 [![Releases](https://img.shields.io/github/v/release/bc-bane/phosphor-touch?color=brightgreen&label=Latest%20Release)](https://github.com/bc-bane/phosphor-touch/releases/latest)
 [![Platforms](https://img.shields.io/badge/Platforms-macOS%20%7C%20Windows-blue)](https://github.com/bc-bane/phosphor-touch/releases)
@@ -11,8 +11,9 @@ Official host desktop companion app for **Phosphor** — turning your iPad or An
 
 **Phosphor Touch** is a lightweight menu bar / system tray utility that runs silently on your computer. When connected to the **Phosphor** tablet app over local Wi-Fi, it seamlessly translates touch gestures, taps, trackpad navigation, and keyboard input into native operating system events.
 
-* ⚡ **Ultra-Low Latency** (~2ms local WebSocket event stream)
-* 📡 **Zero-Config Discovery** (Automatic Bonjour / mDNS pairing)
+* 🖥️ **Display host** — extend or mirror your Mac/PC to the iPad at up to 60 fps with audio, over Wi-Fi or wired USB-C
+* ⚡ **Low-latency touch** over a local WebSocket event stream
+* 📡 **Easy pairing** — Bonjour discovery, QR code, or short pairing code
 * 🖥️ **Multi-Display & Resolution Aware** (Dynamic geometry synchronization)
 * 🪟 **macOS & Windows Support**
 
