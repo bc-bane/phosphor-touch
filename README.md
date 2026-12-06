@@ -55,6 +55,18 @@ Get the latest release for your operating system from the **[Releases Page](http
 
 ---
 
+## 📄 License
+
+Phosphor Touch is proprietary software, all rights reserved. It is free to install and use with the Phosphor app; it may not be copied, modified or redistributed. See [`LICENSE.txt`](LICENSE.txt). The Windows installer shows this agreement.
+
+### Open-source acknowledgements
+
+The Windows build uses libraries from the [FFmpeg](https://ffmpeg.org) project under the GNU Lesser General Public License v3. FFmpeg is a trademark of Fabrice Bellard, originator of the FFmpeg project; Phosphor Touch is not affiliated with or endorsed by FFmpeg. The libraries are unmodified and dynamically linked, so you can replace them with your own compatible build. FFmpeg source and build information are listed in [`licenses/THIRD_PARTY_NOTICES.txt`](licenses/THIRD_PARTY_NOTICES.txt).
+
+Phosphor Touch also bundles Opus (BSD), nlohmann/json (MIT), the Virtual Display Driver (MIT), nefcon (MIT), Electron and other open-source packages. All notices and licence texts are in the [`licenses/`](licenses) folder and in the app via the tray's **About & Licenses…**.
+
+---
+
 ## 🔗 Related Repositories
 
 * **Phosphor Desktop (Source Code)**: [github.com/bc-bane/phosphor_desktop](https://github.com/bc-bane/phosphor_desktop)
