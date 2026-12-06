@@ -1,77 +1,28 @@
-PHOSPHOR TOUCH: THIRD-PARTY NOTICES
-===================================
+PHOSPHOR TOUCH - THIRD-PARTY NOTICES
 
-Phosphor Touch includes the open-source software listed below. Their licence
-texts are in this folder. Phosphor Touch itself is licensed under
-Phosphor-Touch-LICENSE.txt and is not affiliated with or endorsed by any of
-these projects. Nothing in that licence restricts your rights under the
-licences below.
+Phosphor Touch itself is licensed under the Phosphor Touch Software License
+Agreement (Phosphor-Touch-LICENSE.txt in this folder). It includes or
+installs the third-party components below, which remain under their own
+licences. Nothing in the Phosphor Touch licence limits your rights under them.
 
+------------------------------------------------------------------------
+Opus audio codec (libopus 1.5.2), Windows build
+  BSD 3-Clause. Copyright Xiph.Org Foundation and contributors.
+  https://opus-codec.org   Licence text: Opus-LICENSE.txt
 
-FFmpeg (Windows)                                   LGPL version 3
--------------------------------------------------------------------
-The Windows version of Phosphor Touch uses libraries from the FFmpeg project
-(libavcodec, libavutil and libswresample) to encode your screen as video.
-FFmpeg is a trademark of Fabrice Bellard, originator of the FFmpeg project.
+Virtual Display Driver (24.12.24), installed on Windows for extended display
+  MIT. Copyright (c) VirtualDrivers contributors.
+  https://github.com/VirtualDrivers/Virtual-Display-Driver
+  Licence text: Virtual-Display-Driver-LICENSE.txt
 
-  Website:        https://ffmpeg.org
-  Version used:   FFmpeg n8.1.4 (git commit dda796fddf)
-  Build used:     unmodified "lgpl-shared" Windows build from BtbN/FFmpeg-Builds,
-                  tag autobuild-2026-12-04-12-45
-                  https://github.com/BtbN/FFmpeg-Builds/releases/tag/autobuild-2026-12-04-12-45
-  Source code:    https://ffmpeg.org/releases/  (and https://git.ffmpeg.org/ffmpeg.git)
-                  Build scripts and any patches applied by the builder are at
-                  https://github.com/BtbN/FFmpeg-Builds at the tag above.
+nefcon (v1.21.1), used on Windows to install the driver
+  MIT. https://github.com/nefarius/nefcon
+  Licence text: nefcon-LICENSE.txt
 
-The FFmpeg libraries are licensed under the GNU Lesser General Public License,
-version 3 (see FFmpeg-LGPL-3.0.txt and GPL-3.0.txt, which LGPLv3 incorporates).
-This build was compiled without GPL or non-free components. Phosphor Touch has
-not modified FFmpeg. The libraries are dynamically linked: they are the
-avcodec-*.dll, avutil-*.dll, swresample-*.dll (and companion) files stored next
-to phosphor-streamer.exe in the "bin\win32" folder of the application. You may
-replace them with your own compatible build of the same FFmpeg major version.
-
-The FFmpeg build may also contain components of other open-source projects
-(for example hardware-encoder interface headers from NVIDIA and AMD, and Intel
-oneVPL) under permissive licences. See the FFmpeg project documentation and the
-BtbN/FFmpeg-Builds scripts for the exact list.
-
-Phosphor Touch does not use FFmpeg on macOS.
-
-
-Opus audio codec (Windows)                         BSD 3-Clause
--------------------------------------------------------------------
-libopus v1.5.2, https://opus-codec.org. See Opus-LICENSE.txt.
-
-
-nlohmann/json (Windows)                            MIT
--------------------------------------------------------------------
-JSON for Modern C++ v3.11.3, https://github.com/nlohmann/json.
-See nlohmann-json-LICENSE.txt.
-
-
-Virtual Display Driver (Windows)                   MIT
--------------------------------------------------------------------
-VirtualDrivers/Virtual-Display-Driver 24.12.24, installed to provide the
-virtual extended display. https://github.com/VirtualDrivers/Virtual-Display-Driver
-See Virtual-Display-Driver-LICENSE.txt.
-
-
-nefcon (Windows)                                   MIT
--------------------------------------------------------------------
-nefarius/nefcon v1.21.1, used to install the driver.
-https://github.com/nefarius/nefcon  See nefcon-LICENSE.txt.
-
-
-npm packages
--------------------------------------------------------------------
-The JavaScript packages bundled in the app (for example ws, @noble/curves,
-@noble/ciphers, @noble/hashes, bonjour-service, qrcode, electron-updater and
-@jitsi/robotjs) and their licences are listed in NPM-DEPENDENCIES.txt.
-
+npm packages bundled in the application
+  See NPM-DEPENDENCIES.txt for the list with licences.
 
 Electron and Chromium
--------------------------------------------------------------------
-Phosphor Touch is built on Electron (MIT) which includes Chromium and other
-components. Their licences are in LICENSE.electron.txt and LICENSES.chromium.html
-in the application folder.
+  Phosphor Touch is built on Electron (MIT) and Chromium (BSD-style and other
+  licences). Full texts ship with the application (LICENSE.electron.txt and
+  LICENSES.chromium.html in the application folder).

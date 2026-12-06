@@ -27,14 +27,13 @@ do not install or use the Software.
 3. OPEN-SOURCE AND THIRD-PARTY COMPONENTS
    The Software includes third-party components that are licensed under their
    own terms, including open-source licences such as the GNU Lesser General
-   Public License (for example FFmpeg), MIT and BSD licences. They are listed
+   Public License, MIT and BSD licences. They are listed
    with their licence texts in the "licenses" folder installed with the
    Software and in the "About & Licenses" item of the application menu.
    Those licences, and not this agreement, govern your use of those components.
    Nothing in this agreement restricts any right you have under those
    licences, including any right to modify, replace or reverse engineer a
-   component (for example, replacing the FFmpeg libraries with your own build
-   and debugging such modifications) to the extent that licence grants it.
+   component to the extent that licence grants it.
 
 4. UPDATES AND DATA
    The Software may check for, download and install updates. Optional usage
